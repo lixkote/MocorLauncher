@@ -2,7 +2,7 @@
 
 # MocorLauncher
 
-Launcher, music player and T9 keyboard for MocorDroid / Android 4.4 keypad phones (240x320, no touch). Made for the Brondi Energy 4G.
+Launcher, music player and T9 keyboard for MocorDroid / Android 4.4 keypad phones (240x320, no touch screens)
 
 <img src="img/home.png" width="180"> <img src="img/apps.png" width="180"> <img src="img/quick.png" width="180"> <img src="img/player.png" width="180">
 
