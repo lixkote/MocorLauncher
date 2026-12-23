@@ -1,0 +1,6 @@
+out/
+*.apk
+*.idsig
+*.jks
+*.keystore
+android-19.jar
